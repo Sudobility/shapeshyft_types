@@ -6,8 +6,8 @@
       "name": "@sudobility/shapeshyft_types",
       "devDependencies": {
         "@eslint/js": "~9.39.5",
-        "@sudobility/shapeshyft_engine": "^1.0.23",
-        "@sudobility/types": "^1.11.2",
+        "@sudobility/shapeshyft_engine": "^1.0.24",
+        "@sudobility/types": "^1.11.3",
         "@typescript-eslint/eslint-plugin": "~8.72.0",
         "@typescript-eslint/parser": "~8.72.0",
         "eslint": "~9.39.5",
@@ -19,8 +19,8 @@
         "vitest": "~4.1.12",
       },
       "peerDependencies": {
-        "@sudobility/shapeshyft_engine": "^1.0.23",
-        "@sudobility/types": "^1.11.2",
+        "@sudobility/shapeshyft_engine": "^1.0.24",
+        "@sudobility/types": "^1.11.3",
       },
     },
   },
@@ -155,9 +155,9 @@
 
     "@standard-schema/spec": ["@standard-schema/spec@1.1.0", "", {}, "sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w=="],
 
-    "@sudobility/shapeshyft_engine": ["@sudobility/shapeshyft_engine@1.0.23", "https://npm.pkg.github.com/download/@sudobility/shapeshyft_engine/1.0.23/3517370872e22dbf17bfe9b567d5aaaf72223469", { "dependencies": { "@sudobility/types": "^1.11.2" }, "peerDependencies": { "@anthropic-ai/sdk": "^0.39.0", "@google/generative-ai": "^0.21.0", "groq-sdk": "^0.37.0", "openai": "^4.77.0", "sharp": "^0.35.4" } }, "sha512-poqPWHZmaTGhry9qVQQ2TaBUPY/iFQtxdoTUgA6qAdP97Rqo+AYYSQQBa29N/9mpHIiidlIs6QZKMgo+ECrbkQ=="],
+    "@sudobility/shapeshyft_engine": ["@sudobility/shapeshyft_engine@1.0.24", "https://npm.pkg.github.com/download/@sudobility/shapeshyft_engine/1.0.24/edb4d9bdf06de1f926a09706aac00edbdd6bfa45", { "dependencies": { "@sudobility/types": "^1.11.3" }, "peerDependencies": { "@anthropic-ai/sdk": "^0.39.0", "@google/generative-ai": "^0.21.0", "groq-sdk": "^0.37.0", "openai": "^4.77.0", "sharp": "^0.35.4" } }, "sha512-XYmq62TTSlROtU6Gi/JTo3ktcLRSEWfCoTKP/+vko2w/yvr7Aio4HKYDoSjEHu7/tpw9++JK0UbaxBdkBz41Zw=="],
 
-    "@sudobility/types": ["@sudobility/types@1.11.2", "https://npm.pkg.github.com/download/@sudobility/types/1.11.2/d6d0b1809eaca31ef737646032cc431111b58a49", {}, "sha512-gg+bPtcOGNETDt9oNdjcn7R22EfFWmRxMOhj0ADwulBJ9tJ4NaMaXkrTtkWF+figSDZqmD9a9kodgOHseq8gsQ=="],
+    "@sudobility/types": ["@sudobility/types@1.11.3", "https://npm.pkg.github.com/download/@sudobility/types/1.11.3/b7f1501bb89ffdc505bf3114e8d65b55bf8bcee8", {}, "sha512-XswVTxAzl/44OKF45ZB6HN8gEDDsxSlHIjl0feed2JhKRrDtpToHApONa81D2g3s9y5rCyR8LVCjXI3HuBeGRQ=="],
 
     "@types/chai": ["@types/chai@5.2.3", "", { "dependencies": { "@types/deep-eql": "*", "assertion-error": "^2.0.1" } }, "sha512-Mw558oeA9fFbv65/y4mHtXDs9bPnFMZAL/jxdPFUpOHHIXX91mcgEHbS5Lahr+pwZFR8A7GQleRWeI6cGFC2UA=="],
 
